@@ -12,7 +12,10 @@ export function handleError(error, req, res, next) {
     return res.status(404).json({ message: "The requested record was not found." });
   }
   if (error.code === 11000) {
-    return res.status(409).json({ message: "An account with that email already exists." });
+    const message = error.keyPattern?.email
+      ? "An account with that email already exists."
+      : "A record with that unique value already exists.";
+    return res.status(409).json({ message });
   }
 
   console.error(error);

@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.git
+.vscode
+backend/data/store.json
+backend/data/store.json.tmp
+node_modules
+frontend/node_modules
+frontend/dist
+npm-debug.log*

@@ -6,6 +6,9 @@ export async function connectDatabase() {
     throw new Error("MONGO_URI is required. Add it to your .env file.");
   }
 
-  await mongoose.connect(uri);
+  await mongoose.connect(uri, {
+    serverSelectionTimeoutMS: 5000,
+    connectTimeoutMS: 5000,
+  });
   console.log(`MongoDB connected: ${mongoose.connection.host}`);
 }
