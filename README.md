@@ -2,6 +2,10 @@
 
 A full-stack storefront built from scratch with React, Vite, Express, and MongoDB. It includes a searchable product catalog, customer accounts, a persistent shopping bag, cash-on-delivery orders, reviews, and an administrator workspace.
 
+## Live Demo
+
+- **Storefront:** [https://northstar-commerce-lilac.vercel.app/](https://northstar-commerce-lilac.vercel.app/)
+
 ## Requirements
 
 - Node.js 20 or newer
